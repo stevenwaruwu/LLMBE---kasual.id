@@ -1,0 +1,8 @@
+DB schema + seed	    /backend/seed-ai-log.ts
+DB connection	        /backend/src/db.ts
+CRUD API	            /backend/src/routes/aiRules.ts
+AI engine logic	        /backend/src/services/aiEngine.ts
+Chat endpoint	        /backend/src/routes/aiChat.ts
+Config page UI	        /frontend/src/pages/ConfigAiRules.tsx
+API util untuk UI	    /frontend/src/services/api.ts
+UI components	        /frontend/src/components/
